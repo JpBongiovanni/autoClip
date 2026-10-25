@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+shorts_out/
+*.wav
+.examples_cache.json
+currentVod/*
+!currentVod/.gitkeep
+my best shorts/*
+!my best shorts/.gitkeep
+!my best shorts/*.json
